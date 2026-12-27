@@ -12,29 +12,50 @@
 
 </div>
 
-<table width="100%">
+## 🧭 이력
+
+<table align="center">
   <tr>
-    <td width="50%" valign="top">
+    <td align="center" valign="top" width="400">
       <h4>🎓 학력 · 교육</h4>
-      <b>AI-Campus 1기</b> · AI 데이터 분석 트랙<br><sub>2026.08 ~ 2027.01 · 최종 프로젝트 PM</sub><br><br>
-      <b>중앙대학교</b> · 공연영상창작학부 사진전공<br><sub>2021.03 ~ 2026.08 · 융합전공 문화콘텐츠, 부전공 시각디자인</sub>
+      <b>AI-Campus 1기</b><br>
+      AI 데이터 분석 트랙 · 최종 프로젝트 PM<br>
+      <code>2026.08 ~ 2027.01</code><br><br>
+      <b>중앙대학교</b><br>
+      공연영상창작학부 사진전공<br>
+      융합전공 문화콘텐츠 · 부전공 시각디자인<br>
+      <code>2021.03 ~ 2026.08</code>
+      <br><br>
     </td>
-    <td width="50%" valign="top">
+    <td align="center" valign="top" width="400">
       <h4>💼 경력</h4>
-      <b>엠케이네트웍스</b> · 마케팅 인턴<br><sub>2025.02 ~ 2025.08</sub><br><br>
-      유튜브 채널 리브랜딩과 운영<br><sub>첫 쇼츠 1.7만 회 · 구독자 +57%</sub>
+      <b>엠케이네트웍스</b><br>
+      마케팅 인턴 · 유튜브 채널 리브랜딩과 운영<br>
+      첫 쇼츠 1.7만 회 · 구독자 +57%<br>
+      <code>2025.02 ~ 2025.08</code>
+      <br><br>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td align="center" valign="top" width="400">
       <h4>🏆 수상</h4>
-      <b>대상</b> · 머니투데이 유통·커머스 대기업 공모전<br><sub>2026.01 · 이케아 IMC 캠페인</sub><br><br>
-      <b>우수상</b> · 머니투데이 유통·커머스 대기업 공모전<br><sub>2026.01 · CJ온스타일 틱톡샵 콘텐츠·패키지</sub>
+      <b>머니투데이 유통·커머스 대기업 공모전</b><br>
+      <b>대상</b> · 이케아 IMC 캠페인<br>
+      <code>2026.01</code><br><br>
+      <b>머니투데이 유통·커머스 대기업 공모전</b><br>
+      <b>우수상</b> · CJ온스타일 틱톡샵 콘텐츠·패키지<br>
+      <code>2026.01</code>
+      <br><br>
     </td>
-    <td width="50%" valign="top">
+    <td align="center" valign="top" width="400">
       <h4>📜 자격</h4>
-      <b>데이터 분석 준전문가 (ADsP)</b><br><sub>2026.11 · 한국데이터산업진흥원</sub><br><br>
-      <b>GAIQ (Google Analytics)</b><br><sub>2026.04 · Google</sub>
+      <b>데이터 분석 준전문가 (ADsP)</b><br>
+      한국데이터산업진흥원<br>
+      <code>2026.11</code><br><br>
+      <b>GAIQ (Google Analytics)</b><br>
+      Google<br>
+      <code>2026.04</code>
+      <br><br>
     </td>
   </tr>
 </table>
@@ -62,14 +83,21 @@
 커머스 MD의 신규 상품 소싱을 돕는 AI 리서치·의사결정 지원 서비스입니다.
 공개 시장 데이터(네이버 데이터랩, KAMIS, KOSIS 등)로 후보별 소싱 근거와 리포트를 정리하고, 판매가·매입가 가정으로 마진과 손익분기를 계산합니다.
 
-**맡은 일**
+#### 맡은 일
 
-- 🧭 **PM** · 노션 칸반으로 진행 관리, 주간 실행 기록, 프로젝트 일정(ROADMAP), 프론트엔드 레포 PR 리뷰·승인
-- 📋 **기획·조사** · 시장 조사(MARKET_RESEARCH), 경쟁사 분석(COMPETITOR_ANALYSIS, 에그리티커·ChatGPT 실사용 테스트로 차별점 정리), 사용자 테스트 계획(USER_TEST)
-- 📈 **데이터 분석** · 마케팅 지표 설계 문서(MARKETING_ANALYTICS)와 Python 계산 스크립트: 관심 증가율, 예년 관심이 오르기 시작하는 주, 주간 관심 급상승
-- 🎨 **화면 설계** · DESIGN 문서(IA, 화면별 UX, 디자인 시스템, 두더지 마스코트)와 프로토타입
-- 💻 **개발** · React + TypeScript + Vite 앱 골격, ECharts 차트, 소싱 브리핑·상품 인텔리전스·도입 검토(시뮬레이션)·리포트 화면
-- 🎤 **발표** · 최종 발표 자료와 발표
+<table>
+  <thead>
+    <tr><th>역할</th><th>한 일</th><th>근거 문서</th></tr>
+  </thead>
+  <tbody>
+    <tr><td align="center">🧭<br><b>PM</b></td><td>노션 칸반으로 진행 관리 · 주간 실행 기록<br>프로젝트 일정 관리 · 프론트엔드 레포 PR 리뷰·승인</td><td><code>ROADMAP</code></td></tr>
+    <tr><td align="center">📋<br><b>기획 · 조사</b></td><td>시장 조사 · 사용자 테스트 계획과 진행 대본<br>경쟁사 분석: 에그리티커·ChatGPT 실사용 테스트로 차별점 정리</td><td><code>MARKET_RESEARCH</code> <code>USER_TEST</code><br><code>COMPETITOR_ANALYSIS</code></td></tr>
+    <tr><td align="center">📈<br><b>데이터 분석</b></td><td>소비자 관심 지표 설계와 Python 계산 스크립트<br>관심 증가율 · 예년 관심 시작 주 · 주간 관심 급상승</td><td><code>MARKETING_ANALYTICS</code></td></tr>
+    <tr><td align="center">🎨<br><b>화면 설계</b></td><td>IA · 화면별 UX · 디자인 시스템 · 두더지 마스코트<br>화면 프로토타입</td><td><code>DESIGN</code></td></tr>
+    <tr><td align="center">💻<br><b>개발</b></td><td>React + TypeScript + Vite 앱 골격 · ECharts 차트<br>소싱 브리핑 · 상품 인텔리전스 · 도입 검토 · 리포트 화면</td><td><code>fresh-adventure-fe</code></td></tr>
+    <tr><td align="center">🎤<br><b>발표</b></td><td>최종 발표 자료 제작과 발표</td><td></td></tr>
+  </tbody>
+</table>
 
 🔗 [메인 레포(기획·문서)](https://github.com/AI-Campus-1st/fresh-adventure) · [프론트엔드 레포](https://github.com/AI-Campus-1st/fresh-adventure-fe)
 
@@ -83,14 +111,26 @@
       <a href="https://github.com/AI-Campus-1st/mid-marketing-insight"><img src="images/ad-ai-news.jpg" alt="Q1 화면: 월별 AI 언급 기사량과 급증 타임라인"></a>
       <h3>📰 광고대행사 AI 뉴스·공시 비교 대시보드</h3>
       <p><sub>중간 프로젝트 · 2인 · 2026.11</sub></p>
-      <p>광고대행사가 뉴스로 발표한 AI 활동이 DART 정기공시에도 실렸는지 비교하는 Streamlit 대시보드. 뉴스 수집·정제, AI 언급 급증 시점 분석, LLM으로 감성·이슈 추출, 기사량·화제 이슈·기획안 검토 화면과 대시보드 디자인을 맡았습니다. AI 검색·GEO 이슈 비중이 3.5%(2025)에서 13.0%(2026)로 오른 흐름을 찾았습니다.</p>
+      <p>광고대행사의 AI 뉴스가 DART 정기공시에도 실렸는지 비교하는 Streamlit 대시보드</p>
+      <b>맡은 일 · 뉴스 파트</b>
+      <ul>
+        <li>뉴스 수집·정제, AI 언급 급증 시점 분석</li>
+        <li>LLM으로 기사 감성·이슈 추출</li>
+        <li>기사량·화제 이슈·기획안 검토 화면, 대시보드 디자인</li>
+        <li>AI 검색·GEO 이슈 비중 3.5%(2025) → 13.0%(2026) 확인</li>
+      </ul>
       🔗 <a href="https://github.com/AI-Campus-1st/mid-marketing-insight">레포</a> · <a href="https://github.com/AI-Campus-1st/mid-marketing-insight/blob/main/docs/report/report_AB.md">최종 리포트</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/AI-Campus-1st/mini-pjt-3-kamja"><img src="images/ai-ad-rag.jpg" alt="AI 광고 반응 RAG 챗봇 화면"></a>
       <h3>💬 AI 광고 소비자 반응 예측 RAG 챗봇</h3>
       <p><sub>미니 프로젝트 3 · 2026.11</sub></p>
-      <p>AI 이미지를 쓰려는 마케터에게 비슷한 국내 AI 광고 사례의 실제 유튜브 댓글 반응을 근거로 보여 주는 챗봇. 검색 평가 Hit@3 0.781 → 0.875</p>
+      <ul>
+        <li>비슷한 국내 AI 광고 사례의 실제 유튜브 댓글 반응을 근거로 보여 주는 챗봇</li>
+        <li>댓글 2,290개·뉴스·정부 안내서로 지식베이스 구성</li>
+        <li>예상 등급은 LLM이 아니라 코드 규칙으로 판정</li>
+        <li>검색 평가 Hit@3 0.781 → 0.875</li>
+      </ul>
       🔗 <a href="https://github.com/AI-Campus-1st/mini-pjt-3-kamja">레포</a> · <a href="https://github.com/AI-Campus-1st/mini-pjt-3-kamja/blob/main/report/final_report.md">최종 리포트</a>
     </td>
   </tr>
@@ -99,14 +139,22 @@
       <a href="https://moapop-frontend.vercel.app"><img src="images/moapop.jpg" alt="MoaPop 팝업 상세, 실시간 재고, 마이페이지 화면"></a>
       <h3>🛍️ 팝업스토어 굿즈 재고 공유 앱 - MoaPop</h3>
       <p><sub>2026.10</sub></p>
-      <p>팝업스토어 굿즈 재고를 현장 방문자의 제보로 공유하는 모바일 웹앱. React + TypeScript + Tailwind CSS, Supabase, Docker</p>
+      <ul>
+        <li>팝업스토어 굿즈 재고를 현장 방문자의 제보로 공유하는 모바일 웹앱</li>
+        <li>팝업 반경 500m 현장 인증 후 2시간 동안 제보, 포인트·칭호 지급</li>
+        <li>React + TypeScript + Tailwind CSS, Supabase, Vercel 배포</li>
+      </ul>
       🔗 <a href="https://moapop-frontend.vercel.app">서비스 보기</a> · <a href="https://github.com/AI-Campus-1st/MoaPop-Frontend">레포</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/AI-Campus-1st/mini-pjt-2-kamja"><img src="images/furniture-popup.jpg" alt="대형가구 팝업스토어 입지 대시보드 화면"></a>
       <h3>🛋️ 대형가구 팝업스토어 입지 추천 대시보드</h3>
       <p><sub>미니 프로젝트 2 · 2026.09</sub></p>
-      <p>수도권 82개 시군구의 아파트 실거래(수요)와 방문자수를 비교해 팝업 매장 후보지와 광고 타깃을 고르는 Streamlit 대시보드</p>
+      <ul>
+        <li>수도권 82개 시군구의 아파트 실거래(수요)와 방문자수 비교</li>
+        <li>팝업 매장 후보지와 SNS 광고 타깃·시기를 고르는 Streamlit 대시보드</li>
+        <li>공공데이터 API 4종 수집 → DB 마트 → 화면</li>
+      </ul>
       🔗 <a href="https://github.com/AI-Campus-1st/mini-pjt-2-kamja">레포</a>
     </td>
   </tr>
@@ -114,7 +162,10 @@
     <td colspan="2" valign="top">
       <h3>🏠 수도권 대형가구 수요·가구점 입지 분석</h3>
       <p><sub>미니 프로젝트 1 · 2026.08</sub></p>
-      <p>아파트 거래 면적·평당가로 만든 수요 지수와 상권 데이터로 시군구별 대형가구 수요와 가구 소매점 공급을 비교했습니다.</p>
+      <ul>
+        <li>아파트 거래 면적·평당가로 만든 수요 지수(LDI)와 상권 데이터 활용</li>
+        <li>시군구별 대형가구 수요와 가구 소매점 공급 비교</li>
+      </ul>
       🔗 <a href="https://github.com/AI-Campus-1st/mini-pjt-1-kamja">레포</a>
     </td>
   </tr>
