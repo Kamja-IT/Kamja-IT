@@ -119,7 +119,7 @@
         <li>기사량·화제 이슈·기획안 검토 화면, 대시보드 디자인</li>
         <li>AI 검색·GEO 이슈 비중 3.5%(2025) → 13.0%(2026) 확인</li>
       </ul>
-      🔗 <a href="https://github.com/AI-Campus-1st/mid-marketing-insight">레포</a> · <a href="https://github.com/AI-Campus-1st/mid-marketing-insight/blob/main/docs/report/report_AB.md">최종 리포트</a>
+      🔗 <a href="https://github.com/AI-Campus-1st/mid-marketing-insight">레포</a> · <a href="https://github.com/AI-Campus-1st/mid-marketing-insight/blob/main/docs/[%EB%A9%80%ED%8B%B0%EC%BA%A0%ED%8D%BC%EC%8A%A4]%20AI%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D%ED%8A%B8%EB%9E%99%C2%A0%C2%A0%EC%A4%91%EA%B0%84%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20-%20%EA%B9%80%EB%AF%BC%EC%A7%80%20%EC%A7%80%ED%98%9C%EC%9D%B8.pdf">최종 리포트</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/AI-Campus-1st/mini-pjt-3-kamja"><img src="images/ai-ad-rag.jpg" alt="AI 광고 반응 RAG 챗봇 화면"></a>
